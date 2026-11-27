@@ -1,0 +1,7 @@
+{
+  "name": "fitora-database-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node core.test.mjs && node security.test.mjs && node checkout.test.mjs && node owner.test.mjs && node lifecycle.test.mjs && node supporting.test.mjs" },
+  "devDependencies": { "@electric-sql/pglite": "0.5.9" }
+}
