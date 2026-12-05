@@ -1,7 +1,5 @@
 export type MapAction = "map" | "directions";
 
-// Use the current address rather than unverified or stale seed coordinates.
-// Omitting origin lets Maps offer the device location or ask for a starting point.
 export function shopLocationUrl(
   address: string | null | undefined,
   action: MapAction,

@@ -1,7 +1,7 @@
 import { addCalendarDays } from "./calendar";
 
 // Same occupancy boundary as the database: return day + one full cleaning day.
-// Availability already accounts for other rentals' buffers; include our own too.
+// Availability already accounts for other rentals' buffers
 export function rentalRangeAvailable(
   pickup: string,
   returned: string,
